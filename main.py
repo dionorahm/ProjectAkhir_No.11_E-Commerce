@@ -1,5 +1,6 @@
 import login
 import storage
+<<<<<<< HEAD
 import crud_barang
 import customer
 
@@ -195,3 +196,54 @@ def laporan_penjualan():
 
 if __name__ == "__main__":
     main()
+=======
+
+def menu_register():
+    username = input("Username baru: ")
+    nama = input("Nama lengkap : ")
+    password = input("Password     : ")
+    konfirmasi = input("Ulangi password: ")
+
+    if password != konfirmasi:
+        print("Password tidak sama.")
+        return
+    
+    berhasil, pesan = login.register(username, password, nama)
+    print(pesan)
+
+def menu_login():
+    username = input("Username: ")
+    password = input("Password: ")
+
+    berhasil, pesan = login.login(username, password)
+    print(pesan)
+
+def main():
+    while True:
+        print()
+        print("=== MENU ===")
+        print("1. Register")
+        print("2. Login")
+        print("3. Lihat data storage")
+        print("4. Keluar")
+
+        try:
+            pilihan = int(input("Pilih: "))
+        except ValueError:
+            print("Masukkan angka saja!")
+            continue
+
+        if pilihan == 1:
+            menu_register()
+        elif pilihan == 2:
+            menu_login()
+        elif pilihan == 3:
+            storage.tampilkan_data()
+        elif pilihan == 4:
+            print("Sampai jumpa!")
+            break
+        else:
+            print("Pilihan tidak ada.")
+
+main()
+>>>>>>> 76ae5d5fcd8e22e4aa7ecad19a86295e186bdcaa
