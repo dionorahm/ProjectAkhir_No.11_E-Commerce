@@ -1,5 +1,4 @@
 users = {
-<<<<<<< HEAD
     "admin": {
         "password": "admin123",
         "nama": "Administrator",
@@ -22,18 +21,15 @@ transaksi_status = (
     "cancelled"
 )   
 riwayat = []
-=======
-    "admin": ("admin123", "Administrator"),
-}
+
 
 riwayat = []
 
->>>>>>> 76ae5d5fcd8e22e4aa7ecad19a86295e186bdcaa
 def tambah_riwayat(aktivitas):
     riwayat.append(aktivitas)
 
 def tampilkan_data():
-<<<<<<< HEAD
+
     print("\n══════ DATA PENGGUNA ══════")
     for username, data in users.items():
         print(f"{username} | {data['nama']} | {data['role']}")
@@ -80,7 +76,6 @@ def tampilkan_data():
     print("\n════════════════════════════")
 if __name__ == "__main__":
     tampilkan_data()
-=======
     print("=== DATA USER ===")
     nomor = 1
     for username in users:
@@ -99,4 +94,3 @@ if __name__ == "__main__":
 
 if __name__ == "__main__":
     tampilkan_data()
->>>>>>> 76ae5d5fcd8e22e4aa7ecad19a86295e186bdcaa

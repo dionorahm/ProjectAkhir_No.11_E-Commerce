@@ -1,6 +1,5 @@
 import login
 import storage
-<<<<<<< HEAD
 import crud_barang
 import customer
 
@@ -196,7 +195,6 @@ def laporan_penjualan():
 
 if __name__ == "__main__":
     main()
-=======
 
 def menu_register():
     username = input("Username baru: ")
@@ -246,4 +244,3 @@ def main():
             print("Pilihan tidak ada.")
 
 main()
->>>>>>> 76ae5d5fcd8e22e4aa7ecad19a86295e186bdcaa

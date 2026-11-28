@@ -1,5 +1,4 @@
 import storage
-<<<<<<< HEAD
 def daftar(username, password, nama):
     username = username.strip().lower()
     if len(username) < 3:
@@ -26,7 +25,6 @@ def login(username, password):
         return "Password salah"
     storage.current_user = username
     return "Login sukses. Selamat datang, " + user["nama"] + "!"
-=======
 
 def register(username, password, nama):
     username = username.strip().lower()
@@ -56,4 +54,3 @@ def login(username, password):
 
     storage.tambah_riwayat("LOGIN GAGAL: " + username)
     return False, "Username atau password salah."
->>>>>>> 76ae5d5fcd8e22e4aa7ecad19a86295e186bdcaa
