@@ -195,23 +195,3 @@ def laporan_penjualan():
 
 if __name__ == "__main__":
     main()
-
-def menu_register():
-    username = input("Username baru: ")
-    nama = input("Nama lengkap : ")
-    password = input("Password     : ")
-    konfirmasi = input("Ulangi password: ")
-
-    if password != konfirmasi:
-        print("Password tidak sama.")
-        return
-    
-    berhasil, pesan = login.register(username, password, nama)
-    print(pesan)
-
-def menu_login():
-    username = input("Username: ")
-    password = input("Password: ")
-
-    berhasil, pesan = login.login(username, password)
-    print(pesan)
